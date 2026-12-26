@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "p10-addon",
+  "version": "${version}",
+  "name": "P10 Addon",
+  "description": "P10 Addon for Anubis",
+  "authors": [
+    "Th3n0m4d"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "anubis": [
+      "com.th3n0m4d.p10.P10Addon"
+    ]
+  },
+  "mixins": [
+    "p10-addon.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "anubisplus": "*"
+  }
+}

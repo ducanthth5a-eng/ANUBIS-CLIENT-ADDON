@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.th3n0m4d.p10.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LivingEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
